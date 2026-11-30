@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignore the db files
+*.db
+
+# macOS
+.DS_Store
