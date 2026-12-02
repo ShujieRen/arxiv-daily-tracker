@@ -1,0 +1,4 @@
+name: ADT
+
+dependencies:
+  - python=3.11
